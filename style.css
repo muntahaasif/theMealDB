@@ -1,0 +1,350 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body{
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header */
+header nav{
+    background-color: #3b3b3b;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header nav h1{
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #fff;
+    text-transform: uppercase;
+}
+header nav form{
+    display: flex;
+}
+form input[type="text"]{
+    flex-grow: 1;
+    margin-right: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+form button[type="submit"]{
+    background-color: #a8713a;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    border: none;
+}
+form button[type="submit"]:hover{
+    background-color: #f3a94f;
+}
+/* HEADER BASE */
+header nav{
+    background-color: #3b3b3b;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;     /* mobile ke liye helpful */
+}
+
+header nav h1{
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+/* FORM */
+header nav form{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header nav form input{
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-size: 15px;
+    width: 250px;
+}
+
+header nav form button{
+    background-color: rgba(26, 25, 25, 0.842);
+    color: #fff;
+    padding: 10px 14px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+
+
+
+
+/* Recipe container */
+.recipe-container{
+    min-height: 300px;
+    text-align: center;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    width: 80%;
+}
+.recipe{
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    color: #3b3b3b;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    cursor: pointer;
+    max-width: 350px;
+    transition: transform 0.3s;
+}
+.recipe:hover{
+    transform: translateY(-5px);
+}
+.recipe img{
+    height: 250px;
+    object-fit: cover;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.recipe h3{
+    font-size: 20px;
+    margin: 10px 0;
+}
+.recipe p{
+    font-size: 15px;
+    margin: 3px 0;
+}
+.recipe button{
+    margin: 15px auto;
+    padding: 10px 15px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    background-color: #a8713a;
+    color: #fff;
+    transition: 0.3s;
+}
+.recipe button:hover{
+    background-color: #f3a94f;
+}
+
+/* Popup styling */
+.recipe-details{
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #a8713a;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 800px;
+    max-height: 90%;
+    padding: 20px 30px;
+    overflow-y: auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    z-index: 999;
+}
+
+/* Close button */
+.recipe-close-btn{
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: transparent;
+    color: #fff;
+    font-size: 24px;
+    border: none;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+.recipe-close-btn:hover{
+    color: #f3a94f;
+}
+
+/* Popup content */
+.recipe-detail-container{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+}
+.recipe-detail-container h2{
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #fff;
+}
+.recipe-detail-container img{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+.recipe-detail-container ul{
+    list-style: disc;
+    padding: 0;
+    margin: 0 auto 20px auto;
+    display: inline-block;
+    text-align: left;
+}
+.recipe-detail-container li{
+    margin-bottom: 6px;
+    font-size: 16px;
+}
+.recipe-detail-container p{
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+    line-height: 1.6;
+    font-size: 16px;
+    color: #fff;
+    text-align: center;
+}
+/* footer */
+
+.footer{
+    background-color: #3b3b3b;
+    color: #fff;
+    padding: 40px 20px 20px;
+    margin-top: 40px;
+}
+
+.footer-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    width: 90%;
+    margin: auto;
+}
+
+.footer-section h3{
+    font-size: 26px;
+    color: #f3a94f;
+    margin-bottom: 10px;
+}
+
+.footer-section h4{
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #f3a94f;
+}
+
+.footer-section p{
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+.footer-section ul{
+    list-style: none;
+}
+
+.footer-section ul li{
+    margin: 8px 0;
+}
+
+.footer-section ul li a{
+    color: #ddd;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-section ul li a:hover{
+    color: #f3a94f;
+}
+
+.social-icons a{
+    text-decoration: none;
+    margin-right: 10px;
+    color: #ddd;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover{
+    color: #f3a94f;
+}
+
+.footer-bottom{
+    text-align: center;
+    margin-top: 20px;
+    border-top: 1px solid #555;
+    padding-top: 15px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+
+/* Responsive */
+@media(max-width: 600px){
+    .footer-section{
+        text-align: center;
+    }
+    .social-icons a{
+        margin: 0 8px;
+    }
+}
+
+@media screen and (max-width: 768px){
+    .recipe-detail-container img{
+        width: 80%;
+        height: auto;
+    }
+    .recipe-details{
+        width: 95%;
+        height: 85%;
+        padding: 15px;
+    }
+    .recipe-detail-container ul,
+    .recipe-detail-container p{
+        max-width: 100%;
+    }
+}
+@media (max-width: 600px){
+
+    header nav{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header nav h1{
+        margin-bottom: 15px;
+        font-size: 22px;
+    }
+
+    header nav form{
+        width: 100%;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    header nav form input{
+        width: 90%;   /* mobile full width */
+    }
+
+    header nav form button{
+        width: 90%;   /* full width button */
+        padding: 12px;
+    }
+}
+
